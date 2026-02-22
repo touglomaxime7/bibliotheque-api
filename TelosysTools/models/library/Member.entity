@@ -1,0 +1,8 @@
+// Entity Member
+
+Member {
+id              : int    { @Id } ;
+name            : string  {@MaxLen(100) } ;
+ email           : string {@MaxLen(150) } ;
+ membership_date : date   ;
+}

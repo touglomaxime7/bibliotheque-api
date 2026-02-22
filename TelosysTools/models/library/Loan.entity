@@ -1,0 +1,9 @@
+// Entity Loan
+
+Loan {
+ id          :int  { @Id } ;
+ book_id     : int   ;
+ member_id   : int   ;
+ loan_date   : date ;
+ return_date : date ;
+}

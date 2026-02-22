@@ -1,0 +1,10 @@
+// Entity Book
+
+Book {
+  id               : int    { @Id } ;
+  title            : string { @MaxLen(200) } ;
+  author           : string { @MaxLen(100) }
+  isbn             : string { @MaxLen(20) }
+  publication_year : int
+  available_copies : int    { NotNull }
+}
